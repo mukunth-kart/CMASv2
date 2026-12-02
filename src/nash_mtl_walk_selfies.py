@@ -247,6 +247,10 @@ def nash_walk(
         _, z = vae.generate_molecule()
         z = z.to(device)
 
+    out_dir = os.path.dirname(out_file)
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
+
     solver = NashSolver(n_tasks=len(TASKS), optim_niter=optim_niter)
     cols = ["smiles", "step"] + list(TASKS.keys())
     passing, seen = [], set()

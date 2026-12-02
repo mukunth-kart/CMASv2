@@ -201,6 +201,10 @@ def pcgrad_walk(
         _, z = vae.generate_molecule()
         z = z.to(device)
 
+    out_dir = os.path.dirname(out_file)
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
+
     cols = ["smiles", "step", "valid", "passes", "unique"] + list(TASKS.keys())
     passing, seen = [], set()
 
