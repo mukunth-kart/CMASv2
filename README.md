@@ -1,6 +1,6 @@
 # SELFIES GRU-VAE & Multi-Objective Latent Optimization
 
-*(Repository name is `CMASv2`, though this codebase implements the **SELFIES GRU-VAE + Multi-Task Latent Optimization** pipeline rather than a graph transformer / diffusion architecture.)*
+<!-- *(Repository name is `CMASv2`, though this codebase implements the **SELFIES GRU-VAE + Multi-Task Latent Optimization** pipeline rather than a graph transformer / diffusion architecture.)* -->
 
 This repository trains a Bidirectional-GRU Variational Autoencoder (VAE) over **SELFIES** molecular representations, fits differentiable **AKT1 activity** and **ADMET** property oracles in the 128-dimensional VAE latent space, and performs gradient-based multi-objective latent-space walks using **PCGrad** and **Nash-MTL** variants to discover molecules passing all target property thresholds.
 
