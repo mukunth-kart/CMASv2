@@ -79,21 +79,19 @@ This repository trains a Bidirectional-GRU Variational Autoencoder (VAE) over **
 │   └── selfies_vocab.json              # Pre-built 152-token SELFIES WordLevel tokenizer
 ├── train_selfies_vae.py                # CLI entry point for VAE pretraining / fine-tuning
 ├── eval_finetuned.py                   # Evaluate validity, uniqueness, and AKT1 Tanimoto similarity
+├── requirements.txt
 └── LICENSE
 ```
 
 ## Dependencies
 
-Core Python packages used across the codebase:
+Install the required packages with:
 
-- `torch`
-- `numpy`, `pandas`, `openpyxl` (for reading `AKT1 CHEMBL.xlsx`)
-- `rdkit`
-- `selfies`
-- `transformers`, `tokenizers`
-- `scikit-learn`
-- `cvxpy` (for Nash-MTL walkers)
-- `pyyaml`, `tqdm`
+```bash
+pip install -r requirements.txt
+```
+
+Packages included: `torch`, `numpy`, `pandas`, `openpyxl` (for `AKT1 CHEMBL.xlsx`), `rdkit`, `selfies`, `transformers`, `tokenizers`, `scikit-learn`, `cvxpy`, `ecos` (`cp.ECOS` solver used by Nash-MTL walkers), `pyyaml`, and `tqdm`.
 
 ## Usage
 

@@ -1,0 +1,13 @@
+torch
+numpy
+pandas
+openpyxl
+rdkit
+selfies
+transformers
+tokenizers
+scikit-learn
+cvxpy
+ecos
+pyyaml
+tqdm
